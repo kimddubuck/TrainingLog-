@@ -940,12 +940,12 @@
       ] },
       { t:'🌀 전신 · 웜업', items:[
         { id:'0YGv8gP8yjc', n:'관절 움직이기 8가지', sh:true },
-        { id:'-VnE2Mz_xvY', n:'하루 6시간 이상 앉아 있다면', sh:true, wait:true },
-        { id:'PD5mohzZAio', n:'하루 6시간 이상 앉아있다면 (어깨)', sh:true, wait:true },
-        { id:'LZKlQ9o3lMw', n:'골반·흉추·목을 한 번에 푸는 스트레칭', sh:true, wait:true },
-        { id:'FTKSSdtT8FY', n:'아침 스트레칭 루틴', sh:true, wait:true },
-        { id:'Gaw3d6-8ICg', n:'운동 전 필수 웜업 5가지', sh:true, wait:true },
-        { id:'-HkyGYT18kc', n:'운동 전 이 동작 1분만', sh:true, wait:true },
+        { id:'-VnE2Mz_xvY', n:'하루 6시간 이상 앉아 있다면', sh:true },
+        { id:'PD5mohzZAio', n:'하루 6시간 이상 앉아있다면 (어깨)', sh:true },
+        { id:'LZKlQ9o3lMw', n:'골반·흉추·목을 한 번에 푸는 스트레칭', sh:true },
+        { id:'FTKSSdtT8FY', n:'아침 스트레칭 루틴', sh:true },
+        { id:'Gaw3d6-8ICg', n:'운동 전 필수 웜업 5가지', sh:true },
+        { id:'-HkyGYT18kc', n:'운동 전 이 동작 1분만', sh:true },
       ] },
     ],
   };
